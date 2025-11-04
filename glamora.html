@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="glamora.css">
+</head>
+
+<body>
+      <header>
+    <div class="whiteback">
+  <nav class="navbar">
+    <h1>Glamora</h1>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul id="nav-links">
+      <li><a href="glamora.html">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+</script>
+  </header>
+        <div class="main">
+        <div class="box">
+        </div>
+        <div class="hero">
+            <span>The GLamora</span>
+            <span>Quality , Beauty , Care , Anytime , Anywhere.</span>
+            <span>Salon-quality beauty and grooming services delivered right to your doorstep..</span>
+            <span>Book today ? Enter your email for Booking .</span>
+            <div class="hero-buttons">
+                <input type="text" placeholder="Email Address">
+                <button class="btn btn-red">Book Now &gt;</button>
+            </div>
+
+        </div>
+        <div class="separation"></div>
+
+    </div>
+    <section class="first" id="services">
+        <div class="text-content">
+            <span>Enjoy the Salon Experience at home</span>
+            <span>Services we offer</span>
+        </div>
+        
+        <div class="service-cards">
+            <div class="card">
+                <h3>Hair Care</h3>
+                <img src="images/download.webp" alt="Haircare">
+                
+                <p>Professional styling, coloring, and treatments at your doorstep.</p>
+            </div>
+            <div class="card">
+                <h3>Skin Care</h3>
+                <img src="images/skincare.webp" alt="skincare">
+                <p>Relax with premium facials and rejuvenating skin therapies.</p>
+            </div>
+            <div class="card">
+                <h3>Makeup</h3>
+                <img src="images/makeup.webp" alt="Makeup">
+                <p>Flawless makeup for every occasion-crafted just for you.</p>
+            </div>
+             <div class="card">
+                <h3>Hands and Feet</h3>
+                <img src="images/hands.jpeg" alt="Hands and Feet">
+                <p> Manicures, pedicures, and spa therapies that leave your hands and feet smooth</p>
+            </div>
+            <div class="card">
+                <h3>Male grooming</h3>
+                <img src="images/Male Grooming.webp" alt="">
+                <p> Grooming services tailored for the modern man who values perfection.</p>
+            </div>
+            <div class="card">
+                <h3>Bridals and Grooms</h3>
+                <img src="images/Bridal and groom.png" alt="">
+                <p>Flawless makeup for every occasion—crafted just for you.</p>
+            </div>
+        </div>
+    </section>
+<section class="about" id="about">
+    <div class="about-container">
+        <h1>Glamora</h1>
+        <p>
+          At <strong>Glamora</strong>, we bring the luxury salon experience to your doorstep. 
+          Our certified beauty and grooming experts specialize in premium hair, skin, makeup, 
+          and wellness services—all in the comfort of your home. We believe self-care should be accessible, hygienic, and personalized. Using top-quality 
+          products and maintaining strict safety standards, we ensure that every Glamora experience 
+          is flawless and unforgettable.
+        </p>
+      </div>
+    </div>
+</section>
+    <section class="contact" id="contact">
+  <div class="contact-container">
+    <h2>Get in Touch</h2>
+    <p>Have questions or want to book a session? We’d love to hear from you!</p>
+
+    <form class="contact-form">
+      <div class="input-group">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+      </div>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn-contact">Send Message</button>
+    </form>
+  </div>
+  </section>
+  <footer class="footer">
+  <div class="footer-content">
+    <h3>Glamora</h3>
+    <p>Beauty • Care • Confidence — Delivered at your doorstep</p>
+
+    <div class="social-icons">
+      <a href="#"><img src="logo/facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="logo/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="logo/twitter.png" alt="Twitter"></a>
+      <a href="#"><img src="logo/social.png" alt="WhatsApp"></a>
+    </div>
+
+    <p class="copyright">© 2025 Glamora Salon. All rights reserved.</p>
+  </div>
+</footer>
+  
+</body>
+
+</html>

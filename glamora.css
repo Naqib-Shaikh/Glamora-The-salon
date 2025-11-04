@@ -1,0 +1,480 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:"poppins",sans-serif;
+}
+body{
+     background-color: white;
+}
+.main{
+    background-image: url("images/salon.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 644px;
+    position: relative;
+}
+.main .box {
+    height: 644px;
+    width: 100%;
+    opacity: 0.44;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+.hero{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+}
+.hero> :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+.hero> :nth-child(2) {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+.hero> :nth-child(4){
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+.separation {
+    height: 7px;
+    background-color: rgb(46, 44, 44);
+    position: relative;
+    z-index: 20;
+}
+/* .first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    flex-direction: column;
+}
+
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+    gap: 23px;
+}
+
+section.first>div :nth-child(1) {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+
+section.first>div :nth-child(2) {
+    font-size: 30px;
+    font-weight: bold;
+
+
+}
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 250px;
+  color: black;
+} */
+ .first {
+  display: flex;
+  flex-direction: column; /* stack heading + cards vertically */
+  justify-content: center;
+  align-items: center;
+  max-width: 90vw;
+  min-height: 100vh;
+  margin: auto;
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+/* -------------------- TEXT CONTENT -------------------- */
+section.first > div.text-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+section.first > div.text-content :nth-child(1) {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+section.first > div.text-content :nth-child(2) {
+  font-size: 1.6rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+.about {
+  max-width: 90vw;
+  padding: 80px 20%;
+  background: linear-gradient(to left, #f1cfcf, #f8f8f8);
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.about-container h1 {
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+
+/* -------------------- SERVICE CARDS -------------------- */
+.service-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* -------------------- INDIVIDUAL CARD -------------------- */
+.card {
+  background: white;
+  color: black;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 2rem;
+  width: 260px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  gap: 20px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+}
+
+/* -------------------- RESPONSIVE DESIGN -------------------- */
+@media (max-width: 768px) {
+  .first {
+    padding: 3rem 1.5rem;
+  }
+
+  section.first > div.text-content :nth-child(1) {
+    font-size: 2.2rem;
+  }
+
+  section.first > div.text-content :nth-child(2) {
+    font-size: 1.2rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .first {
+    min-height: auto;
+  }
+
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.footer {
+  background-color: #111;
+  color: #f3f3f3;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.footer h3 {
+  color: #ff2e6d;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #bbb;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.social-icons img {
+  width: 28px;
+  transition: 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .contact h2 {
+    font-size: 2rem;
+  }
+
+  .footer h3 {
+    font-size: 1.6rem;
+  }
+}
+.contact {
+  background: linear-gradient(to bottom right, #ffe6ef, #fff);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  color: #ff2e6d;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: #444;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-form input,
+.contact-form textarea {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff2e6d;
+  box-shadow: 0 0 8px rgba(255, 46, 109, 0.3);
+}
+
+.btn-contact {
+  background-color: #ff2e6d;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-contact:hover {
+  background-color: #e1225d;
+}
+/* Base styles */
+.whiteback {
+  width: 100%;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.navbar h1 {
+  font-size: 1.5rem;
+  color: #e91e63;
+}
+
+/* Navigation links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+
+/* Hamburger menu button (hidden on desktop) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  margin: 4px 0;
+  transition: 0.3s;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    background: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    text-align: center;
+    display: none;
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .navbar ul.show {
+    display: flex;
+  }
+
+  .navbar li {
+    padding: 0.8rem 0;
+  }
+}
+
+
